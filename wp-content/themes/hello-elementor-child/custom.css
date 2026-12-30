@@ -1,0 +1,8 @@
+/* 1. Màu nền trang */
+body { background-color: #f1f5f9; }
+
+/* 2. Chân trang */
+footer { background-color: #0f172a; color: #ffffff; padding: 15px; text-align: center; }
+
+/* 3. Lời chào của Bài 3 */
+.training-message { color: #dc2626; font-weight: bold; }

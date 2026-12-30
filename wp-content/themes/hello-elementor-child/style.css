@@ -1,0 +1,34 @@
+/*
+Theme Name: Hello Elementor Child
+Description: Child theme của Hello Elementor
+Author: Student
+Template: hello-elementor
+Version: 1.0.0
+Text Domain: hello-elementor-child
+*/
+
+/*
+ * Chức năng: khai báo thông tin theme (khối trên) và chứa CSS tùy chỉnh.
+ * "Template" phải trùng tên thư mục của theme cha.
+ */
+/* Đổi màu nền Header */
+header {
+    background-color: #1e3a8a;
+}
+
+header h2 {
+    color: #ffffff;
+}
+.child-menu a {
+    color: #facc15;
+}
+.btn-demo {
+    background-color: #f97316;
+    border-color: #f97316;
+    color: #ffffff; 
+}
+.btn-demo:hover {
+    background-color: #c2410c;
+
+}   
+h1, h2 { font-family: Georgia, serif;}
